@@ -1,13 +1,3 @@
----
-title: BLIP
-emoji: 🖼️
-colorFrom: blue
-colorTo: indigo
-sdk: gradio
-app_file: app.py
-pinned: false
----
-
 # BLIP
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/BLIP/blob/main/notebooks/experiment.ipynb)
@@ -18,24 +8,22 @@ Generates a natural-language caption for an image using a pretrained vision-lang
 
 - **Task:** Image captioning
 - **Pretrained checkpoint:** `Salesforce/blip-image-captioning-base`
-- **Training:** No training or fine-tuning; inference with pretrained weights.
-- **Notebook:** [Open the experiment in Google Colab](https://colab.research.google.com/github/JohnJoel4/BLIP/blob/main/notebooks/experiment.ipynb)
+- **Training:** This project uses existing pretrained weights for inference. It does not train or fine-tune the model.
+- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/BLIP/blob/main/notebooks/experiment.ipynb)
 
-## Run the notebook
+## Run the experiment
 
 1. Open the Colab badge above.
-2. Select a GPU runtime when recommended.
-3. Run the cells from top to bottom.
-4. Try different images and record output quality and limitations.
+2. Connect to your own Colab runtime. Select a GPU runtime when recommended and available.
+3. Run the notebook cells from top to bottom.
+4. Try additional inputs and prompts, then record the outputs and observations.
 
-## Run the interactive demo locally
+## What to investigate
 
-```bash
-pip install -r requirements.txt
-python app.py
-```
-
-The Gradio entry point is prepared for a Hugging Face Gradio Space. A live Space URL will be added after deployment succeeds; no live URL is claimed yet.
+- What does the model predict or generate?
+- How does its output change across different inputs?
+- How long does inference take in your runtime?
+- What are its failure cases and practical limitations?
 
 ## Limitations
 
@@ -43,4 +31,8 @@ Captions are generated descriptions, not verified facts; the model can omit deta
 
 ## Model source
 
-The checkpoint is loaded from its upstream model repository at runtime. Review its model card, terms, and license before redistribution or commercial use.
+The notebook downloads the pretrained checkpoint from its upstream model repository when needed. Review the model card, license, and terms before redistribution or commercial use.
+
+## Project status
+
+The notebook and inference workflow are published for experimentation. Runtime results and evaluation findings will be added after the notebook has been executed and its outputs have been checked.
