@@ -25,6 +25,22 @@ Generates a natural-language caption for an image using a pretrained vision-lang
 - How long does inference take in your runtime?
 - What are its failure cases and practical limitations?
 
+## Recorded sample caption (one image)
+
+The supplied Colab run used `Salesforce/blip-image-captioning-base` on a green landscape photograph.
+
+**Caption shown in the run:**
+
+> a green field with rocks and grass in the fore
+
+The screenshot shows the landscape image and the generated caption. The visible text ends at “fore”; this may be an incomplete final word, so it should be checked by rerunning the cell and inspecting the full output before treating the caption as final.
+
+- **Checkpoint loading:** The screenshot shows the 990 MB `pytorch_model.bin` download/reconstruction completing and 473/473 weight-loading steps.
+- **Observed output:** The caption identifies the green field, rocks, and grass visible in the image.
+- **Evaluation status:** Qualitative single-image smoke test only. No captioning accuracy, BLEU, METEOR, or other dataset-level metric is claimed.
+
+**Interpretation:** The caption captures prominent scene elements, but the visible result may be cut off at the end. Caption quality should be evaluated on multiple images with reference descriptions, and the complete decoded text should be confirmed.
+
 ## Limitations
 
 Captions are generated descriptions, not verified facts; the model can omit details or hallucinate objects and relationships.
@@ -35,4 +51,4 @@ The notebook downloads the pretrained checkpoint from its upstream model reposit
 
 ## Project status
 
-The notebook and inference workflow are published for experimentation. Runtime results and evaluation findings will be added after the notebook has been executed and its outputs have been checked.
+The notebook contains a reproducible pretrained image-captioning workflow. A qualitative single-image observation is documented below; broader captioning evaluation remains future work.
