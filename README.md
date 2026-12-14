@@ -33,7 +33,7 @@ The supplied Colab run used `Salesforce/blip-image-captioning-base` on a green l
 
 > a green field with rocks and grass in the fore
 
-The screenshot shows the landscape image and the generated caption. The visible text ends at “fore”; this may be an incomplete final word, so it should be checked by rerunning the cell and inspecting the full output before treating the caption as final.
+The screenshot shows the landscape image and the generated caption. [Saved Colab run Gist](https://gist.github.com/JohnJoel4/86efdfca61429d5b54ea9294aa24b632). The visible text ends at “fore”; this may be an incomplete final word, so it should be checked by rerunning the cell and inspecting the full output before treating the caption as final.
 
 - **Checkpoint loading:** The screenshot shows the 990 MB `pytorch_model.bin` download/reconstruction completing and 473/473 weight-loading steps.
 - **Observed output:** The caption identifies the green field, rocks, and grass visible in the image.
